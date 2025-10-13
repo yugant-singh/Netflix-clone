@@ -1,5 +1,5 @@
 # 🎬 Netflix Homepage Clone
-# Live Demo -->[]
+# Live Demo -->[https://yugant-singh.github.io/Netflix-clone/]
 A complete Netflix homepage interface clone built using HTML and CSS. This project replicates the core visual elements and layout of Netflix's landing page with multiple interactive sections.
 
 📋 Project Status
