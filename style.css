@@ -99,7 +99,7 @@ body {
     font-size: 55px;
     text-align: center;
     color: white;
-    font-weight: bold;
+    font-weight: bolder;
 }
 
 .container h4 {
@@ -154,7 +154,6 @@ body {
 
     z-index: 5;
 
-    /* Next section ko thoda upar kheecho */
 
 }
 
@@ -203,3 +202,205 @@ body {
     transform: scale(1.1);
 }
 
+#reason-section {
+    height: 70%;
+    width: 100%;
+    background: #000000;
+    color: white;
+
+    font-family: 'Netflix Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+#reason-section #heading {
+    margin-left: 60px;
+
+
+}
+
+#card-section {
+    margin: 0px 40px;
+
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#card-section .reason-card {
+    margin-top: 20px;
+    height: 320px;
+    width: 270px;
+    background: linear-gradient(#1E162A, #1C1B36, #611E44);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+    padding: 12px 40px;
+    border-radius: 16px;
+    margin-left: 20px;
+
+}
+
+.reason-card h2 {
+    font-size: 26px;
+    text-align: center;
+}
+
+.reason-card p {
+    font-size: 18px;
+    text-align: center;
+}
+
+
+#FAQ {
+    height: 100%;
+    width: 100%;
+    background-color: #000000;
+
+}
+
+#FAQ h2 {
+    color: white;
+    font-size: 25px;
+    margin-left: 136px;
+    margin-bottom: 20px;
+}
+
+#asked-q {
+    height: 500px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.q-box {
+    height: 90px;
+    width: 80%;
+    background: #2D2D2D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 50px;
+    transition: all ease 0.5s;
+}
+
+.q-box h6 {
+
+    font-size: 30px;
+    font-weight: 20;
+    text-align: center;
+    color: white;
+    margin: 0px 20px;
+}
+
+.q-box h1 {
+    color: white;
+    margin-left: 30px;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+.q-box:hover {
+
+    background-color: #534949;
+}
+
+#email-section {
+    height: 30%;
+    width: 100%;
+    background-color: #000000;
+    text-align: center;
+    color: white;
+}
+
+#email-section h4 {
+    font-size: 18px;
+    padding: 20px;
+    font-weight: 300;
+}
+
+.email {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.email input {
+    height: 60px;
+    width: 560px;
+    border: 1px solid rgba(255, 255, 255, 0.294);
+    background-color: #0F0F0F;
+    font-size: 20px;
+    padding-left: 20px;
+    color: white;
+}
+
+.email a {
+    padding: 15px 40px;
+    border-radius: 10px;
+    background-color: #E50914;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+
+}
+
+footer {
+    height: 70%;
+    width: 100%;
+    background-color: #000000;
+    color: white;
+
+
+}
+
+footer p {
+    margin-left: 190px;
+}
+
+.footer-link {
+    margin: 20px 180px;
+    height: 50%;
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: #000000;
+    text-align: center;
+    flex-direction: column;
+
+
+}
+
+.footer-link a {
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 16px;
+    text-decoration: none;
+    color: #ffffff67;
+}
+
+footer select {
+    margin: 16px 180px;
+    font-size: 16px;
+    background: transparent;
+    color: #ffffffad;
+    padding: 8px 25px;
+}
+
+footer select option {
+    color: white;
+}
+
+footer p {
+    font-size: 16px;
+    padding-top: 20px;
+}
